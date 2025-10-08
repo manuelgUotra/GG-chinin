@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>sensibilidad externas| UI Clean</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      padding: 30px 10px;
+      background-color: #000;
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+    }
+
+    .painel {
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .topo {
+      background-color: #111;
+      padding: 12px 20px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 16px;
+      color: #fff;
+      margin-bottom: 25px;
+      border: 1px solid #333;
+    }
+
+    .topo span {
+      color: #ccc;
+    }
+
+    .bloco {
+      background-color: #111;
+      border: 1px solid #333;
+      border-radius: 12px;
+      padding: 15px 18px;
+      margin-bottom: 20px;
+    }
+
+    .titulo {
+      font-size: 14px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #aaa;
+    }
+
+    .linha {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .grupo-botao {
+      flex: 1 1 48%;
+      text-align: center;
+    }
+
+    .botao-circular {
+      background: #000;
+      border: 1px solid #666;
+      padding: 10px;
+      border-radius: 50px;
+      cursor: pointer;
+      font-size: 13px;
+      transition: 0.2s ease;
+      color: #fff;
+    }
+
+    .botao-circular:hover {
+      border-color: #fff;
+    }
+
+    .botao-circular.ativo {
+      background-color: #fff;
+      color: #000;
+      font-weight: bold;
+    }
+
+    .msg-ativada {
+      margin-top: 5px;
+      font-size: 12px;
+      color: #fff;
+      min-height: 14px;
+    }
+
+    .toggle-switch {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+
+    .toggle-switch input {
+      appearance: none;
+      width: 42px;
+      height: 22px;
+      background: #444;
+      border-radius: 50px;
+      position: relative;
+      cursor: pointer;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .toggle-switch input:checked {
+      background-color: #fff;
+    }
+
+    .toggle-switch input::before {
+      content: '';
+      width: 18px;
+      height: 18px;
+      background: #000;
+      border-radius: 50%;
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      transition: 0.3s;
+    }
+
+    .toggle-switch input:checked::before {
+      transform: translateX(20px);
+    }
+
+    /* Nuevo botón de Free Fire */
+    .btn-freefire {
+      background-color: #e63946;
+      color: #fff;
+      padding: 14px;
+      text-align: center;
+      border-radius: 12px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 15px;
+      transition: 0.3s;
+      border: 1px solid #ffb703;
+    }
+
+    .btn-freefire:hover {
+      background-color: #ffb703;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+  <div class="painel">
+    <div class="topo">sensibilidad Chinin💆🏾🔥 <span>- V1</span></div>
+
+    <!-- BLOCO 1 -->
+    <div class="bloco">
+      <div class="titulo">Funciones Exclusivas👹🔥</div>
+      <div class="linha">
+        <div class="grupo-botao">
+          <div class="botao-circular" onclick="ativar(this)">MIRA TRICK</div>
+          <div class="ACTIVADO✅"></div>
+        </div>
+        <div class="grupo-botao">
+          <div class="botao-circular" onclick="ativar(this)">FOV 8%</div>
+          <div class="ACTIVADO✅"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOCO 2 -->
+    <div class="bloco">
+      <div class="titulo">Funciones 2.0</div>
+      <div class="toggle-switch"><label>TIRO TRIK</label><input type="checkbox"></div>
+      <div class="toggle-switch"><label>AUXILAR DO CABEZA V1</label><input type="checkbox"></div>
+      <div class="toggle-switch"><label>AUXILIAR DO CABEZA V2</label><input type="checkbox"></div>
+      <div class="toggle-switch"><label>MACRO </label><input type="checkbox"></div>
+      <div class="toggle-switch"><label>AIM LEGIT </label><input type="checkbox"></div>
+      <div class="toggle-switch"><label>NO TOCAR </label><input type="checkbox"></div>
+    </div>
+
+    <!-- BLOCO 3 -->
+    <div class="bloco">
+      <div class="titulo"> AJUSTE ⚙️V3</div>
+      <div class="linha">
+        <div class="grupo-botao">
+          <div class="botao-circular" onclick="ativar(this)">ESTABILIDAD MIRA </div>
+          <div class="ACTIVADO✅"></div>
+        </div>
+        <div class="grupo-botao">
+          <div class="botao-circular" onclick="ativar(this)">ANTI REPORTE</div>
+          <div class="ACTIVADO✅"></div>
+        </div>
+        <div class="grupo-botao">
+          <div class="botao-circular" onclick="ativar(this)">MIRA X2</div>
+          <div class="ACTIVADO✅"></div>
+        </div>
+        <div class="grupo-botao">
+          <div class="botao-circular" onclick="ativar(this)">ANTI BANEO </div>
+          <div class="ACTIVADO ✅"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NUEVO BLOQUE: ABRIR FREE FIRE -->
+    <div class="bloco">
+      <div class="titulo">Lanzar juego 🎮</div>
+      <div class="btn-freefire" onclick="abrirFreeFire()">Abrir Free Fire</div>
+    </div>
+  </div>
+
+  <script>
+    function ativar(botao) {
+      botao.classList.toggle("ativo");
+      const msg = botao.parentElement.querySelector(".msg-ativada");
+
+      if (botao.classList.contains("ativo")) {
+        msg.innerText = `"${botao.innerText}" ativada`;
+      } else {
+        msg.innerText = "";
+      }
+    }
+
+    // Función segura para abrir Free Fire
+    function abrirFreeFire() {
+      // Intenta abrir la app mediante esquema de Free Fire
+      window.location.href = "freefire://";
+
+      // Si la app no está instalada, redirige a Google Play después de 2 segundos
+      setTimeout(() => {
+        window.location.href = "https://play.google.com/store/apps/details?id=com.dts.freefireth";
+      }, 2000);
+    }
+  </script>
+</body>
+</html>
